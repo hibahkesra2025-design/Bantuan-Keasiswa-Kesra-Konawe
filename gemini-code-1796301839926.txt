@@ -1,0 +1,5 @@
+portal-bantuan-beasiswa/
+├── ...
+├── login.php          <-- Halaman login admin berbasis session
+├── logout.php         <-- Menghapus session dan kembali ke login
+└── admin.php          <-- Dilindungi pengecekan $_SESSION['admin_logged_in']

@@ -1,0 +1,13 @@
+# Konfigurasi sensitif (gunakan config.example.php sebagai acuan)
+config.php
+
+# File unggahan pendaftar (biarkan folder uploads dan .gitkeep tetap ada)
+uploads/*
+!uploads/.gitkeep
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

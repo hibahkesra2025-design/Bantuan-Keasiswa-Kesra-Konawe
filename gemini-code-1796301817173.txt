@@ -1,0 +1,10 @@
+portal-bantuan-beasiswa/
+├── .gitignore
+├── README.md
+├── LICENSE
+├── config.example.php
+├── database.sql
+├── index.php
+├── admin.php
+└── uploads/
+    └── .gitkeep
